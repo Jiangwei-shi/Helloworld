@@ -1,0 +1,138 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "LeetCode21",
+            "request": "launch",
+            "mainClass": "LeetCode.LeetCode21",
+            "projectName": "Helloworld_7f0a69f9"
+        },
+        {
+            "type": "java",
+            "name": "LeetCode141",
+            "request": "launch",
+            "mainClass": "LeetCode.LeetCode141",
+            "projectName": "Helloworld_7f0a69f9"
+        },
+        {
+            "type": "java",
+            "name": "LeetCode234",
+            "request": "launch",
+            "mainClass": "LeetCode.LeetCode234",
+            "projectName": "Helloworld_7f0a69f9"
+        },
+        {
+            "type": "java",
+            "name": "LeetCode206",
+            "request": "launch",
+            "mainClass": "LeetCode.LeetCode206",
+            "projectName": "Helloworld_7f0a69f9"
+        },
+        {
+            "type": "java",
+            "name": "LeetCode2",
+            "request": "launch",
+            "mainClass": "LeetCode.LeetCode2",
+            "projectName": "Helloworld_7f0a69f9"
+        },
+        {
+            "type": "java",
+            "name": "LeetCode160",
+            "request": "launch",
+            "mainClass": "LeetCode.LeetCode160",
+            "projectName": "Helloworld_7f0a69f9"
+        },
+        {
+            "type": "java",
+            "name": "BubbleSort",
+            "request": "launch",
+            "mainClass": "Sort.BubbleSort",
+            "projectName": "Helloworld_7f0a69f9"
+        },
+        {
+            "type": "java",
+            "name": "QuickSort",
+            "request": "launch",
+            "mainClass": "QuickSort",
+            "projectName": "Helloworld_7f0a69f9"
+        },
+        {
+            "type": "java",
+            "name": "SelectionSort",
+            "request": "launch",
+            "mainClass": "SelectionSort",
+            "projectName": "Helloworld_7f0a69f9"
+        },
+        {
+            "type": "java",
+            "name": "BubbleSorte",
+            "request": "launch",
+            "mainClass": "BubbleSorte",
+            "projectName": "Helloworld_7f0a69f9"
+        },
+        {
+            "type": "java",
+            "name": "BubbleSort",
+            "request": "launch",
+            "mainClass": "BubbleSort",
+            "projectName": "Helloworld_7f0a69f9"
+        },
+        {
+            "type": "java",
+            "name": "bubbleSort",
+            "request": "launch",
+            "mainClass": "bubbleSort",
+            "projectName": "Helloworld_7f0a69f9"
+        },
+        {
+            "type": "java",
+            "name": "thirdbridgeOA",
+            "request": "launch",
+            "mainClass": "thirdbridgeOA",
+            "projectName": "Helloworld_7f0a69f9"
+        },
+        {
+            "type": "java",
+            "name": "tencent",
+            "request": "launch",
+            "mainClass": "tencent",
+            "projectName": "Helloworld_7f0a69f9"
+        },
+        {
+            "type": "java",
+            "name": "TencentOA",
+            "request": "launch",
+            "mainClass": "TencentOA",
+            "projectName": "Helloworld_7f0a69f9"
+        },
+        {
+            "type": "java",
+            "name": "tecentOA",
+            "request": "launch",
+            "mainClass": "tecentOA",
+            "projectName": "Helloworld_7f0a69f9"
+        },
+        {
+            "type": "java",
+            "name": "OA1",
+            "request": "launch",
+            "mainClass": "OA1",
+            "projectName": "Helloworld_7f0a69f9"
+        },
+        {
+            "type": "java",
+            "name": "MapComparisonDemo",
+            "request": "launch",
+            "mainClass": "MapComparisonDemo",
+            "projectName": "Helloworld_7f0a69f9"
+        },
+        {
+            "type": "java",
+            "name": "Run Contest1",
+            "request": "launch",
+            "mainClass": "Contest1",
+            "projectName": "Helloworld"
+        }
+    ]
+}
